@@ -6,10 +6,10 @@ title: About
 ---
 
 \
-I am Yuheng Ouyang, a Master of Data Science student at the University of British Columbia. I earned my Bachelor of Science in Computer Science at UBC in 2025.
+I am Yuheng Ouyang, based in Vancouver, BC. I earned my BSc in Computer Science and Master of Data Science at the [University of British Columbia](https://www.ubc.ca/). I am interested in data engineering and software development, especially work that makes data easier to use and verify.
 
-I live in Vancouver, BC, Canada. My interests range from aviation, psychology, pour-over coffee, hot pots...
+For my master's capstone with the Vaccine Evaluation Centre at BC Children’s Hospital Research Institute, my team used R to bring together 35 years of paediatric hospitalization records from three source systems. We built reproducible pipelines to standardize the data and a Shiny dashboard to help researchers explore trends.
 
-While being a student, I worked as Undergraduate Teaching Assistant for [*CPSC 110/107: Systematic Program Design*](https://cs110.students.cs.ubc.ca/admin/syllabus.html) at the [University of British Columbia](https://www.ubc.ca/), Application Developer at [Insurance Corporation of British Columbia](https://www.icbc.com/) and Application Support Analyst at [BC College of Nurses and Midwives](https://www.bccnm.ca/). I am preparing for full-time job opportunities in 2026.
+Before that, I worked as an Application Developer at [ICBC](https://www.icbc.com/), an Application Support Analyst at the [BC College of Nurses and Midwives](https://www.bccnm.ca/), and an Undergraduate Teaching Assistant for [CPSC 110/107](https://cs110.students.cs.ubc.ca/admin/syllabus.html) at UBC. Outside of work, I enjoy aviation, psychology, pour-over coffee, and hot pot.
 
-Feel free to get connected on [GitHub](https://github.com/yhouyang02) or [LinkedIn](https://www.linkedin.com/in/youyang21/)!
+You can explore my [projects](/projects), see my [experience](/experiences), or find me on [GitHub](https://github.com/yhouyang02) and [LinkedIn](https://www.linkedin.com/in/youyang21/).
