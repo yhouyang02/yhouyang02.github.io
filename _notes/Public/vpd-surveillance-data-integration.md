@@ -20,7 +20,7 @@ The project delivered:
 - **Data validation**: We checked for missing identifiers and duplicate records, documented field mappings, and logged discrepancies against the partner’s reference extract for review.
 - **Interactive dashboard**: We built an R Shiny dashboard to help researchers explore hospitalization trends across years and diseases. The public demo uses simulated data.
 
-My contributions included mapping and validating records and helping build the dashboard.
+I contributed to field mapping and data validation and independently built the R Shiny dashboard. I designed separate public and internal builds to balance scientific accuracy, readability, and patient privacy.
 
 Click [here](https://yhouyang02.shinyapps.io/vpd-dashboard-demo/) to open the simulated-data demo, or read the [final report](https://www.yhouyang.me/vec-impact-data-integration/report/) for the full methodology.
 
